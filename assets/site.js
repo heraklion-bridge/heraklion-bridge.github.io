@@ -36,7 +36,7 @@ const SITE = {
     { label: 'Πώς να έρθετε', icon: 'map', href: 'directions_gr/' },
     { label: 'Μαθήματα', icon: 'cap', href: 'lessons/' },
     { label: 'Μάθε Μπριτζ', icon: 'monitor', href: 'https://learn.heraklion-bridge.gr/', newTab: true },
-    { label: 'Πρόγραμμα', icon: 'calendar', href: 'https://program.heraklion-bridge.gr/', newTab: true },
+    { label: 'Πρόγραμμα', icon: 'calendar', href: 'https://calendar.heraklion-bridge.gr/', newTab: true },
     { label: 'English', icon: 'globe', children: [
       { label: 'Home', href: 'home/' },
       { label: 'Directions', href: 'directions/' }
