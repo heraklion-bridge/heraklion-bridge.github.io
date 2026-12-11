@@ -25,7 +25,8 @@ const SITE = {
   menu: [
     { label: 'Όμιλος', icon: 'users', children: [
       { label: 'Το Διοικητικό συμβούλιο του ΟΜΗ', href: 'ds/' },
-      { label: 'Οι αθλητές μας', href: 'https://hellasbridge.org/bridge/players/club/64', newTab: true }
+      { label: 'Οι αθλητές μας', href: 'https://hellasbridge.org/bridge/players/club/64', newTab: true },
+      { label: 'Καταστατικό', href: 'assets/uploads/2026/12/katastatiko-omh.pdf', newTab: true }
     ]},
     { label: 'Το παιχνίδι', icon: 'info', children: [
       { label: 'Γενικές πληροφορίες', href: 'γενικές-πληροφορίες-για-το-μπριτζ/' },
